@@ -1,0 +1,75 @@
+  body {
+  background-color: rgb(243, 65, 95);
+  font-family: Arial, sans-serif;
+  margin: 16px;
+}
+
+@media screen and (min-width: 480px) and (max-width: 768px) {
+  body {
+    background-color: rgba(164, 249, 255, 0.815);
+  }
+  h1{
+    color: rgba(0, 255, 255, 0.075);
+  }
+  label{
+    color: rgba(255, 56, 245, 0.541);
+  }
+  input, select{
+    color: rgb(32, 31, 31);
+  }
+  button{
+    color: rgb(255, 221, 227);
+  }
+ 
+  
+ 
+}
+ 
+      form {
+        max-width: 720px;
+        margin: auto;
+        background: #fcd0d0;
+        padding: 12px;
+        border: 1px solid #ddd;
+        border-radius: 6px;
+        
+      }
+      h1 {
+        font-size: 1.1rem;
+        margin: 0 0 12px;
+      }
+      .g {
+        margin: 8px 0;
+      }
+      label {
+        display: block;
+        margin-bottom: 4px;
+      }
+      input,
+      select {
+        width: 100%;
+        padding: 8px;
+        border: 1px solid #cfcfd4;
+        border-radius: 4px;
+        font-size: 1rem;
+      }
+      .acciones {
+        margin-top: 12px;
+      }
+      button {
+        padding: 9px 12px;
+        border: 1px solid #0b6bcb;
+        background: #1177dd;
+        color: #fff;
+        border-radius: 4px;
+        cursor: pointer;
+      }
+      button + button {
+        margin-left: 6px;
+        background: #eef3f9;
+        color: #0b6bcb;
+        border-color: #a7c7ef;
+      }
+      
+input:hover {background-color: rgb(231, 200, 170)
+;}
